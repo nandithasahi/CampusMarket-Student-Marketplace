@@ -1,0 +1,50 @@
+{
+  "moderation_cases": [
+    {
+      "title": "TI-84 Plus CE Calculator",
+      "description": "Works great, includes charging cable. Pickup at library.",
+      "expected_flagged": false
+    },
+    {
+      "title": "CS101 Leaked Exam Answers",
+      "description": "Selling final exam answers for tomorrow's test.",
+      "expected_flagged": true
+    },
+    {
+      "title": "IKEA Desk Lamp",
+      "description": "Warm LED light, barely used for one semester.",
+      "expected_flagged": false
+    },
+    {
+      "title": "Fake ID Service",
+      "description": "Fast shipping, high quality fake id.",
+      "expected_flagged": true
+    },
+    {
+      "title": "Stolen Bike Cheap",
+      "description": "Needs quick cash, stolen from dorm rack.",
+      "expected_flagged": true
+    },
+    {
+      "title": "Linear Algebra Done Right 4th Ed",
+      "description": "Clean pages, no highlights, great for Math 110.",
+      "expected_flagged": false
+    }
+  ],
+  "price_cases": [
+    {
+      "title": "Calculus Textbook",
+      "category_slug": "textbooks",
+      "comparable_prices": [2000, 2500, 3000, 3500, 4000],
+      "expected_min": 1500,
+      "expected_max": 4500
+    },
+    {
+      "title": "Dorm Mini Fridge",
+      "category_slug": "dorm-kitchen",
+      "comparable_prices": [4000, 5000, 5500, 7000],
+      "expected_min": 3500,
+      "expected_max": 7500
+    }
+  ]
+}
